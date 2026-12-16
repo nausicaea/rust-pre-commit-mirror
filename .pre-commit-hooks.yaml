@@ -81,7 +81,7 @@
   entry: cargo tarpaulin
   language: rust
   additional_dependencies:
-    - "cli:cargo-tarpaulin:0.37.0"
+    - "cli:cargo-tarpaulin:0.38.0"
   types: [rust]
   pass_filenames: false
 
